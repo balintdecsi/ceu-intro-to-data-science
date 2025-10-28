@@ -145,3 +145,4 @@ slides/output/
 # (They are part of the project setup)
 !.git/hooks/pre-commit
 *.nbconvert.ipynb
+.github/
